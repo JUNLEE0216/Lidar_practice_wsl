@@ -1,3 +1,4 @@
 [console_scripts]
 lidar_pub_node = datapack.lidar_pub_node:main
+turtle_controller = datapack.turtle_controller:main
 

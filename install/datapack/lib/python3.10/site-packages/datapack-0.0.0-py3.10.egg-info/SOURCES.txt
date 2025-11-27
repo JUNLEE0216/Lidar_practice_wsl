@@ -9,6 +9,7 @@ build/datapack/datapack.egg-info/top_level.txt
 build/datapack/datapack.egg-info/zip-safe
 datapack/__init__.py
 datapack/lidar_pub_node.py
+datapack/turtle_controller.py
 test/test_copyright.py
 test/test_flake8.py
 test/test_pep257.py

@@ -6,7 +6,7 @@ setup(
     name=package_name,
     version='0.0.0',
     packages=[package_name],
-    install_requires=['setuptools'],
+    install_requires=['setuptools','roslibpy'],
     zip_safe=True,
     maintainer='yourname',
     maintainer_email='your@email.com',
@@ -15,6 +15,7 @@ setup(
     entry_points={
         'console_scripts': [
             'lidar_pub_node = datapack.lidar_pub_node:main',
+            'turtle_controller = datapack.turtle_controller:main',
         ],
     },
 )
